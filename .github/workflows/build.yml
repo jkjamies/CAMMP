@@ -98,14 +98,14 @@ jobs:
 
       # Store already-built plugin as an artifact for downloading
       - name: Upload Plugin Artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ steps.artifact.outputs.filename }}
           path: ./plugin/build/distributions/content/*/*
 
       # Store MCP server shadow JAR as an artifact for downloading
       - name: Upload MCP Server Artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: cammp-mcp
           path: ./mcp-server/build/libs/cammp-mcp.jar
@@ -118,7 +118,7 @@ jobs:
           zip -r ../../cammp-mcp-skill.zip cammp-mcp/
 
       - name: Upload Skills Artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: cammp-skills
           path: |
@@ -166,7 +166,7 @@ jobs:
       # Collect Tests Result of failed tests
       - name: Collect Tests Result
         if: ${{ failure() }}
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: tests-result
           path: |
@@ -237,7 +237,7 @@ jobs:
       # Collect Plugin Verifier Result
       - name: Collect Plugin Verifier Result
         if: ${{ always() }}
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: pluginVerifier-result
           path: ${{ github.workspace }}/plugin/build/reports/pluginVerifier
