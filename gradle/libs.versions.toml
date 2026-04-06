@@ -22,7 +22,7 @@ intelliJPlatform = "2.11.0"
 kotlin = "2.3.10"
 kover = "0.9.7"
 metro = "0.11.1"
-shadow = "9.3.1"
+shadow = "9.4.1"
 kotlinSerialization = "2.3.10"
 
 [libraries]
