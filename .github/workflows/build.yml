@@ -176,7 +176,7 @@ jobs:
 
       # Upload the Kover report to CodeCov
       - name: Upload Code Test Report
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           report_type: test_results
           files: ${{ github.workspace }}/plugin/build/reports/kover/report.xml
@@ -184,7 +184,7 @@ jobs:
 
       # Upload the Kover report to CodeCov
       - name: Upload Code Coverage Report
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           files: ${{ github.workspace }}/plugin/build/reports/kover/report.xml
           token: ${{ secrets.CODECOV_TOKEN }}
